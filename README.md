@@ -74,7 +74,7 @@ Then authenticate with `ant auth login` (or set `ANTHROPIC_API_KEY`).
 | 07 | [Interview prep](docs/07-INTERVIEW-PREP.md) | pitch, whiteboard, 16 Q&As, résumé bullets |
 
 ## Status
-41 tests · 95% coverage · eval gates 100% · lint clean. Synthetic policies and claims —
+41 tests · 94% coverage · eval gates 100% · lint clean. Synthetic policies and claims —
 not real medical or insurance advice.
 
 ## License
